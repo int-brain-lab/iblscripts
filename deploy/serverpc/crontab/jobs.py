@@ -86,7 +86,7 @@ def run_tasks(subjects_path, dry=False, lab=None, count=20):
 @forever(DEFINED_PORTS['run_small'], 600)
 def run_tasks_small(subjects_path, dry=False, lab=None, count=20):
     """
-    Runs backlog of tasks excluding video compression, spike sorting and dlc from task records in Alyx for this server
+    Runs backlog of tasks excluding video compression, spike sorting and pose estimation from task records in Alyx for this server
     :param subjects_path: "/mnt/s0/Data/Subjects"
     :param dry:
     :return:

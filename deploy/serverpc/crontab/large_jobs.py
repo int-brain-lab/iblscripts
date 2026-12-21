@@ -110,7 +110,7 @@ if __name__ == '__main__':
     Examples
     --------
     >>> python large_jobs.py
-    >>> python large_jobs.py --subjects-path /mnt/s0/Data/Subjects --env dlc
+    >>> python large_jobs.py --subjects-path /mnt/s0/Data/Subjects --env litpose
     """
     # Parse parameters
     parser = argparse.ArgumentParser(description='Run large pipeline tasks.')
